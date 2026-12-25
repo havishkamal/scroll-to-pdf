@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Scroll Area to PDF",
+  "version": "2.2",
+  "description": "One click: save the full content of a scrolling page as a PDF.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "debugger",
+    "downloads"
+  ],
+  "action": {
+    "default_title": "Scroll Area to PDF (Alt+Shift+P)"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+P"
+      }
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
