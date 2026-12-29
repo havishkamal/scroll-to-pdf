@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><style>
+:root{color-scheme:light dark;--bg:#fff;--ink:#17325c}
+@media(prefers-color-scheme:dark){:root{--bg:#10192b;--ink:#e8eefb}}
+body{width:250px;margin:0;padding:16px;background:var(--bg);color:var(--ink);font:14px system-ui,sans-serif}
+h1{font-size:17px;margin:0 0 12px}select,button{width:100%;font:inherit;padding:9px;margin-top:6px;border-radius:6px}
+button{background:#ffd84d;color:#17325c;border:0;font-weight:700;cursor:pointer}button:disabled{opacity:.6;cursor:wait}
+</style><h1>Scroll Area to PDF</h1>
+<label for="paper">Paper size</label><select id="paper"><option value="window">Match my window</option><option value="a4">A4</option></select>
+<button id="save">Save as PDF</button><p id="status" role="status"></p><script src="popup.js"></script>
