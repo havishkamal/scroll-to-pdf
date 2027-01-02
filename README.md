@@ -17,11 +17,15 @@ Chats, document panels and side lists often scroll inside their own box, and ord
 
 ## Install
 
-**Microsoft Edge:** [get it from Edge Add-ons](PASTE_YOUR_EDGE_LINK_HERE) and click **Get**.
+**Microsoft Edge:** [get it from Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/bkdpefbocehedoclgdnlghlgkcomgnfi) and click **Get**.
 
-**Chrome:** download [scroll-to-pdf.zip](scroll-to-pdf.zip), unzip it, open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose the folder.
+**Chrome:** [⬇ Download scroll-to-pdf.zip](https://github.com/havishkamal/scroll-to-pdf/raw/main/scroll-to-pdf.zip), unzip it, open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose the folder.
 
-Then open a page and click the extension icon. The [setup page](https://havishkamal.github.io/scroll-to-pdf/) also offers a bookmarklet that needs no installation.
+Then open a page and click the extension icon.
+
+## Bookmarklet (no installation)
+
+[**Get the bookmarklet →**](https://havishkamal.github.io/scroll-to-pdf/) Drag the button to your bookmarks bar, or copy the code with one click.
 
 ## Good to know
 - Chrome briefly shows a "started debugging" bar while making the PDF. This is expected.
@@ -29,4 +33,6 @@ Then open a page and click the extension icon. The [setup page](https://havishka
 - Lists that load only the rows on screen will come out incomplete.
 - The Firefox build is for testing. Saving as PDF from it does not work on macOS.
 
-[Privacy policy](privacy.html)
+## Privacy policy
+
+Scroll Area to PDF processes the page you choose inside your browser. It does not collect, send or sell any data. The only thing it stores is your paper size choice, on your own device.
