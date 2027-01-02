@@ -33,6 +33,4 @@ Then open a page and click the extension icon.
 - Lists that load only the rows on screen will come out incomplete.
 - The Firefox build is for testing. Saving as PDF from it does not work on macOS.
 
-## Privacy policy
-
-Scroll Area to PDF processes the page you choose inside your browser. It does not collect, send or sell any data. The only thing it stores is your paper size choice, on your own device.
+[Privacy policy](privacy.md) · [MIT License](LICENSE)
