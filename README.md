@@ -5,7 +5,7 @@
 
 **Save the whole scroll, not just the screen.**
 
-<p><a href="PASTE_YOUR_EDGE_LINK_HERE"><img src="https://img.shields.io/badge/Get_it_for_Microsoft_Edge-2563EB?style=for-the-badge&logo=microsoftedge&logoColor=white" alt="Get it for Microsoft Edge"></a></p>
+<p><a href="[PASTE_YOUR_EDGE_LINK_HERE](https://microsoftedge.microsoft.com/addons/detail/bkdpefbocehedoclgdnlghlgkcomgnfi)"><img src="https://img.shields.io/badge/Get_it_for_Microsoft_Edge-2563EB?style=for-the-badge&logo=microsoftedge&logoColor=white" alt="Get it for Microsoft Edge"></a></p>
 </div>
 
 Chats, document panels and side lists often scroll inside their own box, and ordinary printing cuts them off. This browser tool saves the full content of that area as a PDF.
